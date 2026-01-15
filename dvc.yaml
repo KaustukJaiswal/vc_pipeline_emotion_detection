@@ -15,6 +15,7 @@ stages:
   feature_engineering:
     cmd: python src/features/feature_engineering.py
     deps:
+    - src/features/feature_engineering.py
     - data/interim
     outs:
     - data/processed
